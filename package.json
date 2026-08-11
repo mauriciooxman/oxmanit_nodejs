@@ -1,25 +1,20 @@
 {
-  "name": "oxmanit-node",
+  "name": "oxmanit-backend-node",
   "version": "1.0.0",
-  "type": "module",
-  "description": "",
-  "main": "index.js",
-"scripts": {
-    "dev": "tsx watch src/server.ts"
-},
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "@types/express": "^5.0.6",
-    "@types/node": "^26.2.0",
-    "tsx": "^4.23.11",
-    "typescript": "^7.0.2"
+  "private": true,
+  "description": "Backend Node.js de Oxman IT",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test"
   },
+  "engines": { "node": ">=20" },
   "dependencies": {
-    "express": "^5.2.1"
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.3"
   }
-  
-
 }
+
